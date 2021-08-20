@@ -1,2 +1,5 @@
 ### Visual Bubble Sort Algorithm
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c8/Bubble-sort-example-300px.gif)
+
+### Visual Insertion Sort Algorithm
+![](https://upload.wikimedia.org/wikipedia/commons/0/0f/Insertion-sort-example-300px.gif)
