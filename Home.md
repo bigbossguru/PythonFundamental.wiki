@@ -3,3 +3,6 @@
 
 ### Visual Insertion Sort Algorithm
 ![](https://upload.wikimedia.org/wikipedia/commons/0/0f/Insertion-sort-example-300px.gif)
+
+### Visual Selection Sort Algorithm
+![](https://upload.wikimedia.org/wikipedia/commons/9/94/Selection-Sort-Animation.gif)
